@@ -8,7 +8,7 @@ TODO
 
 TODO
 
-## Backend (API)
+## Backend (Luftdaten API)
 
 Die Sensordaten müssen von TTN in Richtung [[luftdaten.ino API|https://github.com/opendata-stuttgart/meta/wiki/APIs]] geschickt werden. Dazu brauchen wir einen Service, der die Daten aus dem MQTT Stream rausholt und in Richtung luftdaten.info schickt.
 
